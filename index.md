@@ -1,0 +1,91 @@
+# Política de privacidade do Driinng
+
+**Vigência:** 3 de dezembro de 2026
+**Contato:** dante.ernande@gmail.com
+
+O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma ligação toca, é silenciada ou é rejeitada. Esta política explica quais dados o app usa, o que fica no aparelho e o que vai para o servidor.
+
+**Resumo**
+
+- A triagem acontece toda no seu aparelho, sem internet.
+- Seus contatos, seu histórico de chamadas e seu número de telefone **nunca saem do aparelho**.
+- O app não tem anúncios, não usa ferramentas de análise ou de rastreamento e não vende nem compartilha dados.
+- A conexão com o servidor serve para duas coisas: **baixar** a lista de números denunciados pela comunidade e, **só se você ligar** "Contribuir com a comunidade", **enviar** suas respostas ao "Era spam?".
+
+---
+
+## 1. Dados que ficam só no aparelho
+
+| Dado | Para que serve | Por quanto tempo |
+|---|---|---|
+| **Contatos** (permissão de contatos) | Saber se quem está ligando está na sua agenda e se é favorito, porque as regras dependem disso. O app consulta só o número que está ligando; não copia a agenda. | Não é guardado pelo app |
+| **Histórico do Driinng** (número, horário, decisão e motivo de cada chamada que passou pela triagem, e o nome que a operadora enviar junto com o número, quando enviar) | Mostrar o histórico, as estatísticas e o mapa, e detectar repetição ou rajadas de ligações | 90 dias; você pode apagar antes em Ajustes → Limpar histórico |
+| **Suas listas** de bloqueados e permitidos | Aplicar suas regras | Até você remover |
+| **Nomes que você dá aos números** ("Dar nome" na ficha) | Mostrar o nome no histórico e nos avisos | Até você apagar o nome |
+| **Suas respostas ao "Era spam?"** | Bloquear o número ("Sim") ou tirá-lo das regras automáticas ("Não") | Até você desinstalar o app ou limpar os dados |
+| **Seu número** (opcional, informado em Ajustes) | Detectar números parecidos com o seu | Até você remover |
+| **Cópia da lista da comunidade** | Decidir chamadas sem precisar de internet | Atualizada diariamente |
+
+O app não lê o registro de chamadas do sistema nem as suas mensagens SMS. Os dados do app também não entram no backup automático do Android.
+
+## 2. Dados que vão para o servidor
+
+O servidor do Driinng usa o [Supabase](https://supabase.com) como provedor de banco de dados, com servidores em São Paulo (Brasil). A conexão é sempre criptografada (HTTPS).
+
+### 2.1 Download da lista da comunidade (ligado por padrão)
+
+Uma vez por dia, só no Wi-Fi, o app baixa os números que **várias pessoas** denunciaram. Nesse download o app **não envia nenhum dado seu**. Como em qualquer acesso à internet, o provedor recebe tecnicamente o endereço IP da conexão e pode mantê-lo por pouco tempo em registros de acesso. O Driinng não usa esse endereço para nada.
+
+Você pode desligar em **Ajustes → Comunidade → Usar a lista da comunidade**.
+
+### 2.2 Envio das suas respostas (desligado por padrão)
+
+Só acontece se você ligar **Ajustes → Comunidade → Contribuir com a comunidade**. Nesse caso, para cada resposta ao "Era spam?" dada **depois** de ligar a opção, o app envia:
+
+- um **código (hash SHA-256)** do número que ligou para você, não o número em texto;
+- a resposta: "era spam" ou "não era spam";
+- a categoria, quando houver (por exemplo, "Golpe").
+
+Para evitar abuso, cada instalação recebe um **identificador anônimo**, criado sem e-mail, telefone ou qualquer cadastro. Ele permite contar uma opinião por instalação e limitar o número de denúncias por dia. O identificador não está ligado ao seu nome, ao seu número de telefone nem ao seu aparelho.
+
+**Sobre o hash, com franqueza:** ele impede que o número apareça em texto no servidor, mas não é um segredo forte. Existem poucos números de telefone possíveis, e quem tiver acesso ao banco conseguiria descobrir o número testando todas as combinações. O que o sistema protege de verdade é **quem denunciou**: as denúncias individuais não são públicas. Cada instalação só consegue ver as próprias.
+
+**O que é público:** a lista consolidada, ou seja, o hash do número, uma pontuação e a categoria mais citada. Um número só entra nela depois de denunciado por **pelo menos 3 instalações diferentes**. Denúncias mais antigas pesam menos e, depois de 180 dias, deixam de contar.
+
+## 3. Por quanto tempo os dados ficam no servidor
+
+- **Denúncias:** são apagadas automaticamente do servidor 180 dias depois da última atualização. Uma instalação anônima que fica sem nenhuma denúncia é apagada depois de 30 dias.
+- **Identificador anônimo sem nenhuma denúncia:** apagado automaticamente depois de 30 dias.
+- **Registros técnicos de acesso do provedor:** mantidos por pouco tempo, conforme as regras do Supabase.
+
+## 4. Seus direitos (LGPD)
+
+Você pode, a qualquer momento:
+
+- **Parar de enviar:** desligue "Contribuir com a comunidade". Nada mais é enviado.
+- **Apagar as denúncias já enviadas:** em Ajustes → Comunidade → Apagar minhas denúncias. Isso apaga do servidor todas as denúncias desta instalação e o identificador anônimo dela, e desliga o envio. A lista pública se ajusta em até 1 hora. Se não conseguir usar o botão, escreva para dante.ernande@gmail.com.
+- **Apagar tudo do aparelho:** limpe os dados do app ou desinstale. O identificador anônimo é perdido junto, e as denúncias ligadas a ele deixam de poder ser associadas a você.
+
+A base legal para o envio é o seu **consentimento**, dado quando você liga a opção e que pode ser retirado quando quiser. O download da lista se baseia no **legítimo interesse** de proteger você de ligações indesejadas, sem tratar dados seus.
+
+## 5. Permissões do Android
+
+| Permissão | Por quê |
+|---|---|
+| App de identificação de chamadas e spam (papel de triagem) | Decidir se cada chamada toca, é silenciada ou é rejeitada |
+| Contatos | Diferenciar contatos de desconhecidos |
+| Notificações | Avisar quando uma chamada foi barrada e perguntar "Era spam?" |
+| Internet e estado da rede | Baixar a lista da comunidade (só no Wi-Fi) e, se você quiser, enviar respostas |
+| Iniciar com o aparelho | Manter a atualização diária agendada depois de reiniciar |
+
+## 6. Crianças
+
+O Driinng não é direcionado a crianças e não coleta dados de crianças de forma intencional.
+
+## 7. Mudanças nesta política
+
+Se esta política mudar, a versão nova será publicada neste endereço com a nova data de vigência. Mudanças que ampliem o que é enviado ao servidor só valerão com um novo consentimento seu.
+
+## 8. Contato
+
+Dúvidas ou pedidos: dante.ernande@gmail.com.
