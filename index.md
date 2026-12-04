@@ -9,7 +9,7 @@ O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma 
 
 - A triagem acontece toda no seu aparelho, sem internet.
 - Seus contatos, seu histórico de chamadas e seu número de telefone **nunca saem do aparelho**.
-- O app não tem anúncios, não usa ferramentas de análise ou de rastreamento e não vende nem compartilha dados.
+- O app não tem anúncios, não inclui ferramentas de análise ou de rastreamento próprias e não vende nem compartilha dados. (A biblioteca de compras do Google Play, usada só para o Driinng Pro, segue a política do Google; veja a seção 2.3.)
 - A conexão com o servidor serve para duas coisas: **baixar** a lista de números denunciados pela comunidade e, **só se você ligar** "Contribuir com a comunidade", **enviar** suas respostas ao "Era spam?".
 
 ---
@@ -54,7 +54,7 @@ Para evitar abuso, cada instalação recebe um **identificador anônimo**, criad
 
 ### 2.3 Compras do Driinng Pro
 
-A assinatura e a compra única do Driinng Pro são feitas pelo **Google Play**, seguindo a política de privacidade do Google. Os dados de pagamento (cartão, Pix, nome, endereço) ficam com o Google: **o Driinng não recebe nenhum deles**. O app só consulta o Google Play para saber se há uma compra ativa nesta conta e guarda essa resposta (sim ou não) no aparelho. Nada sobre a compra é enviado ao servidor do Driinng.
+A assinatura e a compra única do Driinng Pro são feitas pelo **Google Play**, seguindo a política de privacidade do Google. Os dados de pagamento (cartão, Pix, nome, endereço) ficam com o Google: **o Driinng não recebe nenhum deles**. O app só consulta o Google Play para saber se há uma compra ativa nesta conta e guarda essa resposta (sim ou não) no aparelho. Nada sobre a compra é enviado ao servidor do Driinng. Para funcionar, a biblioteca de compras do Google Play, incluída no app, pode enviar ao Google dados técnicos sobre as compras e o funcionamento dela, conforme a política de privacidade do Google. O Driinng não tem acesso a esses dados.
 
 ## 3. Por quanto tempo os dados ficam no servidor
 
