@@ -32,13 +32,13 @@ O app não lê o registro de chamadas do sistema nem as suas mensagens SMS. Os d
 
 O servidor do Driinng usa o [Supabase](https://supabase.com) como provedor de banco de dados, com servidores em São Paulo (Brasil). A conexão é sempre criptografada (HTTPS).
 
-### 2.1 Download da lista da comunidade (ligado por padrão)
+### 2.1 Download da lista da comunidade (Driinng Pro; ligado por padrão para quem assina)
 
 Uma vez por dia, só no Wi-Fi, o app baixa os números que **várias pessoas** denunciaram. Nesse download o app **não envia nenhum dado seu**. Como em qualquer acesso à internet, o provedor recebe tecnicamente o endereço IP da conexão e pode mantê-lo por pouco tempo em registros de acesso. O Driinng não usa esse endereço para nada.
 
 Você pode desligar em **Ajustes → Comunidade → Usar a lista da comunidade**.
 
-### 2.2 Envio das suas respostas (desligado por padrão)
+### 2.2 Envio das suas respostas (Driinng Pro; desligado por padrão)
 
 Só acontece se você ligar **Ajustes → Comunidade → Contribuir com a comunidade**. Nesse caso, para cada resposta ao "Era spam?" dada **depois** de ligar a opção, o app envia:
 
@@ -51,6 +51,10 @@ Para evitar abuso, cada instalação recebe um **identificador anônimo**, criad
 **Sobre o hash, com franqueza:** ele impede que o número apareça em texto no servidor, mas não é um segredo forte. Existem poucos números de telefone possíveis, e quem tiver acesso ao banco conseguiria descobrir o número testando todas as combinações. O que o sistema protege de verdade é **quem denunciou**: as denúncias individuais não são públicas. Cada instalação só consegue ver as próprias.
 
 **O que é público:** a lista consolidada, ou seja, o hash do número, uma pontuação e a categoria mais citada. Um número só entra nela depois de denunciado por **pelo menos 3 instalações diferentes**. Denúncias mais antigas pesam menos e, depois de 180 dias, deixam de contar.
+
+### 2.3 Compras do Driinng Pro
+
+A assinatura e a compra única do Driinng Pro são feitas pelo **Google Play**, seguindo a política de privacidade do Google. Os dados de pagamento (cartão, Pix, nome, endereço) ficam com o Google: **o Driinng não recebe nenhum deles**. O app só consulta o Google Play para saber se há uma compra ativa nesta conta e guarda essa resposta (sim ou não) no aparelho. Nada sobre a compra é enviado ao servidor do Driinng.
 
 ## 3. Por quanto tempo os dados ficam no servidor
 
@@ -77,6 +81,7 @@ A base legal para o envio é o seu **consentimento**, dado quando você liga a o
 | Notificações | Avisar quando uma chamada foi barrada e perguntar "Era spam?" |
 | Internet e estado da rede | Baixar a lista da comunidade (só no Wi-Fi) e, se você quiser, enviar respostas |
 | Iniciar com o aparelho | Manter a atualização diária agendada depois de reiniciar |
+| Compras no Google Play | Assinar ou comprar o Driinng Pro e saber se a compra está ativa |
 
 ## 6. Crianças
 
