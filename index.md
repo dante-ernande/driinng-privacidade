@@ -1,6 +1,6 @@
 # Política de privacidade do Driinng
 
-**Vigência:** 3 de dezembro de 2026
+**Vigência:** 7 de dezembro de 2026
 **Contato:** dante.ernande@gmail.com
 
 O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma ligação toca, é silenciada ou é rejeitada. Esta política explica quais dados o app usa, o que fica no aparelho e o que vai para o servidor.
@@ -50,7 +50,7 @@ Para evitar abuso, cada instalação recebe um **identificador anônimo**, criad
 
 **Sobre o hash, com franqueza:** ele impede que o número apareça em texto no servidor, mas não é um segredo forte. Existem poucos números de telefone possíveis, e quem tiver acesso ao banco conseguiria descobrir o número testando todas as combinações. O que o sistema protege de verdade é **quem denunciou**: as denúncias individuais não são públicas. Cada instalação só consegue ver as próprias.
 
-**O que é público:** a lista consolidada, ou seja, o hash do número, uma pontuação e a categoria mais citada. Um número só entra nela depois de denunciado por **pelo menos 3 instalações diferentes**. Denúncias mais antigas pesam menos e, depois de 180 dias, deixam de contar.
+**O que é público:** a lista consolidada, ou seja, o hash do número, uma pontuação e a categoria mais citada. Um número só entra nela depois de denunciado por **pelo menos 5 instalações diferentes**, e cada denúncia só conta depois que a instalação tem 48 horas. Alguns números (como os de serviços essenciais) podem ser protegidos e nunca entrar na lista. Denúncias mais antigas pesam menos e, depois de 180 dias, deixam de contar.
 
 ### 2.3 Compras do Driinng Pro
 
