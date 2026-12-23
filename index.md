@@ -1,6 +1,6 @@
 # Política de privacidade do Driinng
 
-**Vigência:** 7 de dezembro de 2026
+**Vigência:** 23 de dezembro de 2026
 **Contato:** dante.ernande@gmail.com
 
 O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma ligação toca, é silenciada ou é rejeitada. Esta política explica quais dados o app usa, o que fica no aparelho e o que vai para o servidor.
@@ -8,7 +8,7 @@ O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma 
 **Resumo**
 
 - A triagem acontece toda no seu aparelho, sem internet.
-- Seus contatos, seu histórico de chamadas e seu número de telefone **nunca saem do aparelho**.
+- Seus contatos, seu histórico de chamadas e seu número de telefone **nunca saem do aparelho** por conta própria do app (veja a seção 2.4 sobre os botões que você pode tocar).
 - O app não tem anúncios, não inclui ferramentas de análise ou de rastreamento próprias e não vende nem compartilha dados. (A biblioteca de compras do Google Play, usada só para o Driinng Pro, segue a política do Google; veja a seção 2.3.)
 - A conexão com o servidor serve para duas coisas: **baixar** a lista de números denunciados pela comunidade e, **só se você ligar** "Contribuir com a comunidade", **enviar** suas respostas ao "Era spam?".
 
@@ -55,6 +55,10 @@ Para evitar abuso, cada instalação recebe um **identificador anônimo**, criad
 ### 2.3 Compras do Driinng Pro
 
 A assinatura e a compra única do Driinng Pro são feitas pelo **Google Play**, seguindo a política de privacidade do Google. Os dados de pagamento (cartão, Pix, nome, endereço) ficam com o Google: **o Driinng não recebe nenhum deles**. O app só consulta o Google Play para saber se há uma compra ativa nesta conta e guarda essa resposta (sim ou não) no aparelho. Nada sobre a compra é enviado ao servidor do Driinng. Para funcionar, a biblioteca de compras do Google Play, incluída no app, pode enviar ao Google dados técnicos sobre as compras e o funcionamento dela, conforme a política de privacidade do Google. O Driinng não tem acesso a esses dados.
+
+### 2.4 Abrir um número no WhatsApp ou no Telegram
+
+Na ficha de um número há os botões "Ver no WhatsApp" e "Ver no Telegram". **Só quando você toca** em um deles, o Android abre o link daquele serviço com o número no endereço, no app correspondente ou no navegador, e o serviço recebe o número conforme a política de privacidade dele. O Driinng não envia mensagem, não recebe resposta e não fica sabendo se o número tem conta.
 
 ## 3. Por quanto tempo os dados ficam no servidor
 
