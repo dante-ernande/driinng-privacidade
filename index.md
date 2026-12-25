@@ -1,6 +1,6 @@
 # Política de privacidade do Driinng
 
-**Vigência:** 23 de dezembro de 2026
+**Vigência:** 24 de dezembro de 2026
 **Contato:** dante.ernande@gmail.com
 
 O Driinng é um app de triagem de chamadas: ele decide, no seu aparelho, se uma ligação toca, é silenciada ou é rejeitada. Esta política explica quais dados o app usa, o que fica no aparelho e o que vai para o servidor.
@@ -59,6 +59,10 @@ A assinatura e a compra única do Driinng Pro são feitas pelo **Google Play**, 
 ### 2.4 Abrir um número no WhatsApp ou no Telegram
 
 Na ficha de um número há os botões "Ver no WhatsApp" e "Ver no Telegram". **Só quando você toca** em um deles, o Android abre o link daquele serviço com o número no endereço, no app correspondente ou no navegador, e o serviço recebe o número conforme a política de privacidade dele. O Driinng não envia mensagem, não recebe resposta e não fica sabendo se o número tem conta.
+
+### 2.5 Exportar o histórico
+
+Em Histórico → Exportar, você pode gerar um arquivo PDF ou CSV com as chamadas do seu histórico (números, nomes, datas e decisões). O arquivo é criado no aparelho, na pasta que **você** escolher, e **não** é enviado ao Driinng. Ele só sai do aparelho se você compartilhar ou se a pasta escolhida for sincronizada por outro serviço (como um armazenamento em nuvem). Apagar o histórico no app não apaga os arquivos já salvos.
 
 ## 3. Por quanto tempo os dados ficam no servidor
 
